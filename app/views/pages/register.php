@@ -1,0 +1,1 @@
+<?php redirect_to('/login', ['tab'=>'cadastro'], 'cadastro'); ?>

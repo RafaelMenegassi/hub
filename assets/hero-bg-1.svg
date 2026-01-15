@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#111a2f"/>
+      <stop offset="1" stop-color="#0a0f19"/>
+    </linearGradient>
+    <linearGradient id="flare" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#d11f3a" stop-opacity="0.0"/>
+      <stop offset="0.5" stop-color="#d11f3a" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7c2ae8" stop-opacity="0.0"/>
+    </linearGradient>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="520" fill="url(#bg)"/>
+  <rect width="1600" height="520" fill="url(#flare)"/>
+
+  <!-- colorful accents -->
+  <circle cx="1280" cy="110" r="120" fill="#ff2f5d" opacity="0.35" filter="url(#blur)"/>
+  <circle cx="1420" cy="170" r="150" fill="#00d1ff" opacity="0.18" filter="url(#blur)"/>
+  <circle cx="240" cy="420" r="190" fill="#7c2ae8" opacity="0.20" filter="url(#blur)"/>
+
+  <!-- subtle grid -->
+  <g opacity="0.10" stroke="#8ea0c4" stroke-width="1">
+    <path d="M0 420H1600"/>
+    <path d="M0 360H1600"/>
+    <path d="M0 300H1600"/>
+    <path d="M0 240H1600"/>
+    <path d="M0 180H1600"/>
+    <path d="M0 120H1600"/>
+    <path d="M0 60H1600"/>
+    <path d="M200 0V520"/>
+    <path d="M400 0V520"/>
+    <path d="M600 0V520"/>
+    <path d="M800 0V520"/>
+    <path d="M1000 0V520"/>
+    <path d="M1200 0V520"/>
+    <path d="M1400 0V520"/>
+  </g>
+
+  <!-- car silhouette -->
+  <g fill="none" stroke="#d7e1ff" stroke-opacity="0.55" stroke-width="3">
+    <path d="M520 330
+             C560 290 620 260 705 252
+             L860 244
+             C935 240 980 258 1040 298
+             L1110 304
+             C1140 306 1162 326 1162 352
+             L1162 368
+             C1162 386 1148 400 1130 400
+             L1108 400
+             C1100 364 1072 342 1038 342
+             C1004 342 976 364 968 400
+             L742 400
+             C734 364 706 342 672 342
+             C638 342 610 364 602 400
+             L560 400
+             C534 400 514 380 514 354
+             L514 350
+             C514 342 516 336 520 330Z"/>
+    <circle cx="672" cy="400" r="34"/>
+    <circle cx="1038" cy="400" r="34"/>
+    <path d="M675 255 L740 300 L945 292"/>
+  </g>
+
+  <g opacity="0.18" stroke="#ff2f5d" stroke-width="2">
+    <path d="M1100 120 C990 170 870 210 720 235" fill="none"/>
+  </g>
+
+</svg>

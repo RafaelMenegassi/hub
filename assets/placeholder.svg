@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#2f6bff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#00c2ff" stop-opacity=".25"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="900" fill="#0a0f15"/>
+  <rect x="0" y="0" width="1400" height="900" fill="url(#g)"/>
+  <g fill="none" stroke="#cfe5ff" stroke-opacity=".16" stroke-width="10">
+    <path d="M160 610 C 340 510, 520 510, 700 610 C 880 710, 1060 710, 1240 610" />
+    <path d="M220 620 L 330 520 L 1050 520 L 1160 620" />
+    <circle cx="410" cy="640" r="70"/>
+    <circle cx="990" cy="640" r="70"/>
+  </g>
+  <g fill="#eaf2ff" fill-opacity=".92" font-family="Arial, Helvetica, sans-serif">
+    <text x="80" y="120" font-size="56" font-weight="700">Hub dos Blindados</text>
+    <text x="80" y="175" font-size="26" fill-opacity=".75">Imagem ilustrativa • Substitua pelas fotos reais do veículo</text>
+  </g>
+</svg>
